@@ -839,6 +839,10 @@ developement on BitBucket
 - [FreeJCVM](https://sourceforge.net/projects/freejcvm) (**SourceForge**) _[last commit 2015]_ <br>
 Free javacard vm implementation for AVR MCU.
 
+- [Choupi JavaCard VM](https://github.com/gavz/choupi)    ![stars](https://img.shields.io/github/stars/gavz/choupi.svg?style=social) ![lastcommit](https://img.shields.io/github/last-commit/gavz/choupi.svg) ![numcontributors](https://img.shields.io/github/contributors-anon/gavz/choupi.svg) [![License](https://img.shields.io/github/license/gavz/choupi)](https://github.com/gavz/choupi/blob/HEAD/LICENSE) 
+  <br>
+CHOUPI - An open-source secure-oriented Java Card Virtual Machine. CHOUPI is a Java Card Virtual Machine security-oriented for small footprint device. Currently, this implementation provides a proof-of-concept of Java Card 3.0.5.
+
 - [Java Card Simulator via Node.js](https://github.com//abdelhak-mes/javacard-api)    ![stars](https://img.shields.io/github/stars/abdelhak-mes/javacard-api.svg?style=social) ![lastcommit](https://img.shields.io/github/last-commit/abdelhak-mes/javacard-api.svg) ![numcontributors](https://img.shields.io/github/contributors-anon/abdelhak-mes/javacard-api.svg) [![License](https://img.shields.io/github/license/abdelhak-mes/javacard-api)](https://github.com/abdelhak-mes/javacard-api/blob/HEAD/LICENSE) 
   <br>
 This project provides an implementation of a Java Card Runtime Enviornment (JCRE) produced using Node.js which is capable of creating virtual smart card devices and sending APDU commands to the smart card devices for execution via a RESTful API. The project also provides a web-based interface for interacting with the JCRE. 
