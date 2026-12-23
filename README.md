@@ -84,6 +84,10 @@ Free implementation of the MRTD (Machine Readable Travel Documents) standards as
 - [JMRTD applet without EAC support](https://github.com/walterschell/jmrtd-noeac)    ![stars](https://img.shields.io/github/stars/walterschell/jmrtd-noeac.svg?style=social) ![lastcommit](https://img.shields.io/github/last-commit/walterschell/jmrtd-noeac.svg) ![numcontributors](https://img.shields.io/github/contributors-anon/walterschell/jmrtd-noeac.svg) [![License](https://img.shields.io/github/license/walterschell/jmrtd-noeac)](https://github.com/walterschell/jmrtd-noeac/blob/HEAD/LICENSE)   <br> 
 Fork of JMRTD electronic passport applet without EAC support. The target device for this project is G+D SmartCafe Expert 144k Dual.
 
+- [JeDI applet](https://github.com/llogar/JeDI)    ![stars](https://img.shields.io/github/stars/llogar/JeDI.svg?style=social) ![lastcommit](https://img.shields.io/github/last-commit/llogar/JeDI.svg) ![numcontributors](https://img.shields.io/github/contributors-anon/llogar/JeDI.svg) [![License](https://img.shields.io/github/license/llogar/JeDI)](https://github.com/llogar/JeDI/blob/HEAD/LICENSE) 
+  <br> 
+An open source Java Card applet that simulates the electronic part of the Slovenian national ID card (eOI). It is meant for developing and testing eOI software without a real card.
+
 - [SIC eID card](https://github.com/nversbra/SIC)    ![stars](https://img.shields.io/github/stars/nversbra/SIC.svg?style=social) ![lastcommit](https://img.shields.io/github/last-commit/nversbra/SIC.svg) ![numcontributors](https://img.shields.io/github/contributors-anon/nversbra/SIC.svg) [![License](https://img.shields.io/github/license/nversbra/SIC)](https://github.com/nversbra/SIC/blob/HEAD/LICENSE) 
   <br> 
 A privacy-friendly alternative for the Belgian eID card. The project aims to improve security of Belgian ID holders by limiting the current extensive exposure of their profiles. To do so, we build an alternative ID card which limits service providers to strickly necessary ID holder profile information. 
